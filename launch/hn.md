@@ -47,7 +47,7 @@ Zero runtime dependencies. Works on macOS, Linux and Windows (bash, zsh, fish,
 PowerShell). No network code at all.
 
 Demo GIF and the design write-up are in the README:
-https://github.com/OWNER/git-rewind
+https://github.com/genda-benjamin/git-rewind
 
 I'd especially like feedback on two things:
   1. Is the shell hook intrusive enough to annoy you? Read-only commands are

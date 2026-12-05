@@ -5,7 +5,7 @@ Thanks for being here. This project is intentionally small: no runtime dependenc
 ## Setup
 
 ```bash
-git clone https://github.com/OWNER/git-rewind
+git clone https://github.com/genda-benjamin/git-rewind
 cd git-rewind
 npm link          # makes the `rewind` command point at your checkout
 npm test

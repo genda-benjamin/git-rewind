@@ -75,7 +75,7 @@ rewind init
 
 Then break something.
 
-github.com/OWNER/git-rewind
+github.com/genda-benjamin/git-rewind
 
 ---
 

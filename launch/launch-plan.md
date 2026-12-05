@@ -13,7 +13,7 @@ The reason this can travel: every developer has personally lost work to `git res
 
 ## Phase 0 — before anyone sees it (T-7 to T-1)
 
-- [ ] **Replace `OWNER`** in `README.md`, `package.json`, `CONTRIBUTING.md`, `.github/workflows/ci.yml`, `SECURITY.md`.
+- [x] Repository URLs point at `genda-benjamin/git-rewind` (README, package.json, LICENSE, CONTRIBUTING and launch drafts).
 - [ ] Create the GitHub repo `git-rewind`, push `main`, confirm CI passes on all three OSes.
 - [ ] **Publish to npm**: `npm publish --access public`. Confirm `npx git-rewind-cli --version` works on a clean machine.
 - [ ] Record `demo/demo.gif` with VHS (see `launch/gif-storyboard.md`). Keep it under 10 MB.

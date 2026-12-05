@@ -34,14 +34,14 @@
     "git-reset",
     "safety"
   ],
-  "author": "OWNER",
+  "author": "genda-benjamin",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/git-rewind.git"
+    "url": "git+https://github.com/genda-benjamin/git-rewind.git"
   },
   "bugs": {
-    "url": "https://github.com/OWNER/git-rewind/issues"
+    "url": "https://github.com/genda-benjamin/git-rewind/issues"
   },
-  "homepage": "https://github.com/OWNER/git-rewind#readme"
+  "homepage": "https://github.com/genda-benjamin/git-rewind#readme"
 }

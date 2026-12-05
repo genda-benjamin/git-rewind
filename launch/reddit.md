@@ -38,7 +38,7 @@ It restores files, the exact staged/unstaged split, untracked files, and the
 branch pointer. Every restore takes a safety snapshot first, so undo is
 undoable.
 
-It's local-only, no network, zero dependencies: github.com/OWNER/git-rewind
+It's local-only, no network, zero dependencies: github.com/genda-benjamin/git-rewind
 
 Happy to go into the plumbing (temp index + write-tree, index copies, refs
 under refs/rewind/*) if anyone's interested. And if you know of a case where
@@ -74,7 +74,7 @@ is git objects behind refs, so it dedupes and survives gc. Prune with
 
 Zero dependencies, Node 20+, bash/zsh/fish/PowerShell.
 
-github.com/OWNER/git-rewind
+github.com/genda-benjamin/git-rewind
 ```
 
 ---

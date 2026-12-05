@@ -6,7 +6,7 @@
 
 **Git has no undo. Now it does.**
 
-[![CI](https://github.com/OWNER/git-rewind/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/git-rewind/actions/workflows/ci.yml)
+[![CI](https://github.com/genda-benjamin/git-rewind/actions/workflows/ci.yml/badge.svg)](https://github.com/genda-benjamin/git-rewind/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/git-rewind-cli.svg)](https://www.npmjs.com/package/git-rewind-cli)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
@@ -55,7 +55,7 @@ rewind init
 npx git-rewind-cli list
 
 # from source
-git clone https://github.com/OWNER/git-rewind
+git clone https://github.com/genda-benjamin/git-rewind
 cd git-rewind && npm link
 ```
 </details>
@@ -198,7 +198,7 @@ Ideas and PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 If `rewind` saves your afternoon once, a star helps someone else find it before theirs is ruined.
 
 ```bash
-gh repo star OWNER/git-rewind
+gh repo star genda-benjamin/git-rewind
 ```
 
 ## License
