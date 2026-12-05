@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a capability or a UX improvement
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the moment where rewind lets you down, not the implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would good look like?
+      description: Commands, flags, output. Rough is fine.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [snapshots, restore/undo, shell integration, performance, storage, docs, packaging, other]
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints this should respect
+      options:
+        - label: No runtime dependencies
+          required: false
+        - label: Works on Windows
+          required: false
+        - label: Never runs network code
+          required: false

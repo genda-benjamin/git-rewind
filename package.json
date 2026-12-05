@@ -1,0 +1,47 @@
+{
+  "name": "git-rewind-cli",
+  "version": "0.1.0",
+  "description": "Automatic undo for git. Snapshots your working tree, index and untracked files so nothing is ever lost.",
+  "type": "module",
+  "bin": {
+    "rewind": "bin/rewind.js",
+    "git-rewind": "bin/rewind.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs/demo.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:one": "node --test",
+    "check": "node --check src/cli.js && node --check src/snapshot.js && node --check src/restore.js"
+  },
+  "keywords": [
+    "git",
+    "undo",
+    "snapshot",
+    "backup",
+    "reflog",
+    "cli",
+    "time-machine",
+    "recovery",
+    "git-reset",
+    "safety"
+  ],
+  "author": "OWNER",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/git-rewind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/git-rewind/issues"
+  },
+  "homepage": "https://github.com/OWNER/git-rewind#readme"
+}

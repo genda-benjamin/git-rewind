@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="rewind terminal demo: git reset --hard followed by rewind undo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="880" height="470" rx="16" fill="#010409"/>
+  <rect x="8" y="8" width="864" height="454" rx="12" fill="url(#bg)" stroke="#30363d" filter="url(#shadow)"/>
+
+  <!-- title bar -->
+  <rect x="8" y="8" width="864" height="40" rx="12" fill="#21262d"/>
+  <rect x="8" y="36" width="864" height="12" fill="#21262d"/>
+  <circle cx="34" cy="28" r="6" fill="#ff5f56"/>
+  <circle cx="56" cy="28" r="6" fill="#ffbd2e"/>
+  <circle cx="78" cy="28" r="6" fill="#27c93f"/>
+  <text x="440" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" text-anchor="middle">~/projects/api — zsh</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" xml:space="preserve">
+    <!-- prompt 1 -->
+    <text x="34" y="82">
+      <tspan fill="#7ee787">➜</tspan><tspan fill="#79c0ff"> api</tspan><tspan fill="#8b949e"> git:(</tspan><tspan fill="#ff7b72">main</tspan><tspan fill="#8b949e">) </tspan><tspan fill="#e6edf3">git reset --hard HEAD~3</tspan>
+    </text>
+    <text x="34" y="110" fill="#8b949e">HEAD is now at 8f2c1a9 wip: checkout flow</text>
+
+    <text x="34" y="152" fill="#8b949e">… two hours of work, gone …</text>
+
+    <!-- prompt 2 -->
+    <text x="34" y="194">
+      <tspan fill="#7ee787">➜</tspan><tspan fill="#79c0ff"> api</tspan><tspan fill="#8b949e"> git:(</tspan><tspan fill="#ff7b72">main</tspan><tspan fill="#8b949e">) </tspan><tspan fill="#e6edf3">rewind undo</tspan>
+    </text>
+
+    <text x="34" y="228">
+      <tspan fill="#79c0ff">↩</tspan><tspan fill="#e6edf3"> snapshot </tspan><tspan fill="#ffa657" font-weight="bold">#42</tspan><tspan fill="#8b949e"> (12s ago, before git reset --hard)</tspan>
+    </text>
+    <text x="34" y="254" fill="#e6edf3">  6 files · staging area restored</text>
+    <text x="34" y="280">
+      <tspan fill="#7ee787">  branch</tspan><tspan fill="#e6edf3"> main ← 3d9e0f1</tspan>
+    </text>
+    <text x="34" y="306" fill="#8b949e">  safety   your pre-restore state is snapshot #43</text>
+
+    <!-- prompt 3 -->
+    <text x="34" y="348">
+      <tspan fill="#7ee787">➜</tspan><tspan fill="#79c0ff"> api</tspan><tspan fill="#8b949e"> git:(</tspan><tspan fill="#ff7b72">main</tspan><tspan fill="#8b949e">) </tspan><tspan fill="#e6edf3">git status</tspan>
+    </text>
+    <text x="34" y="376" fill="#8b949e">On branch main</text>
+    <text x="34" y="402" fill="#8b949e">Your branch is ahead of 'origin/main' by 2 commits.</text>
+    <text x="34" y="428">
+      <tspan fill="#8b949e">nothing to commit, working tree </tspan><tspan fill="#7ee787">clean</tspan>
+    </text>
+
+    <!-- cursor -->
+    <rect x="34" y="440" width="9" height="16" fill="#e6edf3" opacity="0.8"/>
+  </g>
+</svg>
