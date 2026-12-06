@@ -16,7 +16,7 @@ The reason this can travel: every developer has personally lost work to `git res
 - [x] Repository URLs point at `genda-benjamin/git-rewind` (README, package.json, LICENSE, CONTRIBUTING and launch drafts).
 - [ ] Create the GitHub repo `git-rewind`, push `main`, confirm CI passes on all three OSes.
 - [ ] **Publish to npm**: `npm publish --access public`. Confirm `npx git-rewind-cli --version` works on a clean machine.
-- [ ] Record `demo/demo.gif` with VHS (see `launch/gif-storyboard.md`). Keep it under 10 MB.
+- [x] Record `demo/demo.gif` with VHS from `demo/demo.tape` (15 s, 214 KB, well under 10 MB).
 - [ ] Put the GIF at the top of the README, above the tagline. The first 3 seconds decide the star.
 - [ ] Cut a `v0.1.0` GitHub release with the GIF embedded and install instructions.
 - [ ] **Dogfood it for 5 straight days.** Use it, break things, fix the paper cuts. Any rough edge a stranger hits in the first 60 seconds is a lost star.
@@ -26,7 +26,7 @@ The reason this can travel: every developer has personally lost work to `git res
       3. Do they say "oh, that's nice" out loud? If not, fix the demo, not the code.
 - [ ] Seed 5–8 issues labelled `good first issue` (completions, Scoop/Homebrew, TUI, docs). An empty issue tracker looks abandoned.
 - [ ] Add repo topics: `git`, `cli`, `undo`, `snapshot`, `developer-tools`, `nodejs`, `productivity`.
-- [ ] Set the GitHub social preview image (1280×640 PNG; export `docs/demo.svg` or a screenshot).
+- [x] Social preview generated at `docs/social-preview.png` (1280×640) — upload it in Settings → Social preview.
 - [ ] Add a `FUNDING.yml` or a "sponsor" line only if you actually want it.
 
 ## Phase 1 — launch day (pick Tue–Thu)

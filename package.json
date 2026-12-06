@@ -10,7 +10,6 @@
   "files": [
     "bin",
     "src",
-    "docs/demo.svg",
     "README.md",
     "LICENSE"
   ],

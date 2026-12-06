@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/demo.svg" alt="rewind demo" width="880">
+<img src="https://raw.githubusercontent.com/genda-benjamin/git-rewind/main/demo/demo.gif" alt="git reset --hard HEAD~3 then rewind undo restores the commits" width="880">
 
 # rewind
 
@@ -17,7 +17,7 @@ Works on **macOS, Linux and Windows** · bash, zsh, fish and PowerShell
 
 ---
 
-`rewind` snapshots your **entire working tree** — uncommitted edits, staged changes, untracked files, deleted files and even the branch pointer — after every command you run. Then one command puts it all back.
+`rewind` snapshots your **entire working tree** — uncommitted edits, staged changes, untracked files, deleted files and even the branch pointer — at every shell prompt and before every git command. Then one command puts it all back.
 
 ```console
 $ git reset --hard HEAD~3        # oh no
