@@ -1,7 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-export const VERSION = '0.1.0';
+const pkgPath = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'package.json');
+export const VERSION = JSON.parse(fs.readFileSync(pkgPath, 'utf8')).version;
 
 export function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });

@@ -263,3 +263,11 @@ test('outside a repository the CLI fails with a helpful message', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('--version reports the version in package.json', () => {
+  const pkg = JSON.parse(
+    fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+  );
+  const r = repo();
+  assert.equal(rewind(r, '--version').stdout.trim(), pkg.version);
+});

@@ -3,6 +3,12 @@
 All notable changes to this project are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [0.1.2] — 2026-12-06
+
+### Fixed
+- `rewind --version` and `rewind doctor` reported a hardcoded `0.1.0` regardless of the installed version. They now read `package.json`.
+- Added a test that fails if the reported version drifts from `package.json`.
+
 ## [0.1.1] — 2026-12-06
 
 Documentation and packaging only; no behaviour changes.
