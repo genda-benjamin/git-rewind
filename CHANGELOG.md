@@ -3,6 +3,18 @@
 All notable changes to this project are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [0.1.1] — 2026-12-06
+
+Documentation and packaging only; no behaviour changes.
+
+### Changed
+- README now leads with a recorded demo GIF (`demo/demo.gif`) instead of a static banner.
+- `demo/demo.tape` is self-contained and records the full `git reset --hard` → `rewind undo` story.
+- Added `docs/social-preview.png` (1280×640) for the GitHub social card.
+
+### Removed
+- Hand-built SVG banner (`docs/demo.svg`) and its `files` entry.
+
 ## [0.1.0] — 2026-12-05
 
 First public release.
